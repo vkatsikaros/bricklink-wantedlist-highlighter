@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="1.1893044"
+     inkscape:cx="408.22181"
+     inkscape:cy="1026.6505"
+     inkscape:window-width="1920"
+     inkscape:window-height="1032"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:#000080;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path234"
+       cx="61.099758"
+       cy="224.91542"
+       r="7.637085"
+       inkscape:export-filename="icon16.png"
+       inkscape:export-xdpi="23.526453"
+       inkscape:export-ydpi="23.526453" />
+    <circle
+       style="fill:#aa0000;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path288"
+       cx="58.750629"
+       cy="223.07106"
+       r="1.9369401" />
+    <circle
+       style="fill:#000080;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path234-3"
+       cx="158.39792"
+       cy="225.13861"
+       r="17.647938"
+       inkscape:export-filename="icon128.png"
+       inkscape:export-xdpi="87.173164"
+       inkscape:export-ydpi="87.173164" />
+    <circle
+       style="fill:#aa0000;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path288-6"
+       cx="152.9695"
+       cy="220.87663"
+       r="4.4759221" />
+    <circle
+       style="fill:#000080;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path234-7"
+       cx="107.08902"
+       cy="224.17249"
+       r="11.271032"
+       inkscape:export-filename="icon48.png"
+       inkscape:export-xdpi="49.677967"
+       inkscape:export-ydpi="49.677967" />
+    <circle
+       style="fill:#aa0000;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke markers fill;stop-color:#000000"
+       id="path288-5"
+       cx="103.62211"
+       cy="221.45055"
+       r="2.8585925" />
+  </g>
+</svg>

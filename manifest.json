@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "BrickLink Wanted List Highlighter",
+  "version": "1.0",
+  "description": "Highlights BrickLink wanted list items based on inventory status",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://www.bricklink.com/v2/wanted/search.page*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
